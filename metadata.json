@@ -1,0 +1,8 @@
+{
+  "name": "NexusChat: Enterprise-Ready Real-Time Communication Platform",
+  "description": "A comprehensive real-time chat application featuring role-based access control, AI-powered moderation, automated chat summarization, and deep analytics dashboards for both users and administrators.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
